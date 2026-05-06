@@ -1,6 +1,6 @@
-# Rinogress - Women's Fashion Online Store
+# Rinodress - Women's Fashion Online Store
 
-Rinogress is a modern e-commerce website for women's fashion, inspired by the Ricidress platform.
+Rinodress is a modern e-commerce website for women's fashion, inspired by the Rinodress platform.
 
 ## Features
 
